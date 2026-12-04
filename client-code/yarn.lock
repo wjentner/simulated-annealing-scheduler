@@ -3585,9 +3585,9 @@ balanced-match@^4.0.2:
   integrity sha512-BLrgEcRTwX2o6gGxGOCNyMvGSp35YofuYzw9h1IMTRmKqttAZZVU67bdb9Pr2vUHA8+j3i2tJfjO6C6+4myGTA==
 
 baseline-browser-mapping@^2.11.37:
-  version "2.11.41"
-  resolved "https://registry.yarnpkg.com/baseline-browser-mapping/-/baseline-browser-mapping-2.11.41.tgz#a6c7113e6b56fed236cb5bf341fc3469e3529e74"
-  integrity sha512-yjL/sZCpbpL0ocwmrUe1YFUelyMcifcByF4UYCBDyubFXQRs3lUjo9VoPKdjoFFhmzLAAGNJb1GBBCQJ6B4eyg==
+  version "2.11.42"
+  resolved "https://registry.yarnpkg.com/baseline-browser-mapping/-/baseline-browser-mapping-2.11.42.tgz#ddd58ec14b92216df248938d64c944594841ae47"
+  integrity sha512-zZavzWoNo65+3gcv5AQetEgQ86Rbsge3QPe3wjQFjl1D4/mYzqreOR6DkE0SMMBqYr95w0mLi+69+V0SSeOStQ==
 
 batch@0.6.1:
   version "0.6.1"
@@ -4310,13 +4310,13 @@ dom-serialize@^2.2.1:
     void-elements "^2.0.0"
 
 dom-serializer@^3.0.0:
-  version "3.1.2"
-  resolved "https://registry.yarnpkg.com/dom-serializer/-/dom-serializer-3.1.2.tgz#c0c6ac3088aa814bb05b288250411fdd3db7e42d"
-  integrity sha512-T/5a3rNRUBPdJXI1uMA852Hwft5p+qSoy2WktR7DrcE3T8OoRLa+EhPnnhLtQ23g8/82N8fTK0HdcdlTN7omZQ==
+  version "3.2.0"
+  resolved "https://registry.yarnpkg.com/dom-serializer/-/dom-serializer-3.2.0.tgz#6ec97b581031b7520a48f908785fe80e5edc2c23"
+  integrity sha512-qSwy2wBIDAEcElArdIvo2TIarfWJuyKrtmNFPQ43l3ADeEdvXxTcmjFKb+Xw+1ryolATMQLCsecVnypTnFeHKg==
   dependencies:
     domelementtype "^3.0.0"
     domhandler "^6.0.0"
-    entities "^8.1.0"
+    entities "^9.0.0"
 
 domelementtype@^3.0.0:
   version "3.0.0"
@@ -4331,9 +4331,9 @@ domhandler@^6.0.0, domhandler@^6.0.1:
     domelementtype "^3.0.0"
 
 domutils@^4.0.2:
-  version "4.0.2"
-  resolved "https://registry.yarnpkg.com/domutils/-/domutils-4.0.2.tgz#0c1ac1fdbe8f554a60a6f5eb143ee85630327c94"
-  integrity sha512-qI4JLRKnSzqFqr7hAlS5xQDusBCjKSEG4t4+7aNrIQMHBcsC2TGEhuyABJdYkgSewL57PNLYEiibY2iPKhKpaA==
+  version "4.1.1"
+  resolved "https://registry.yarnpkg.com/domutils/-/domutils-4.1.1.tgz#942207a93e6a5359791ee38776e9101d8216cdb1"
+  integrity sha512-+2wnY7KtKRbd/sHzKsrNHK7OZrmykkVrZMbXpBFEA+KDDxcAzVBAh9vEDkcQJFo6NRXONFM9OCqgd1vu8KHnYg==
   dependencies:
     dom-serializer "^3.0.0"
     domelementtype "^3.0.0"
@@ -4367,9 +4367,9 @@ ee-first@1.1.1:
   integrity sha512-WMwm9LhRUo+WUaRN+vRuETqG89IgZphVSNkdFgeb6sS/E4OrDIN7t48CAewSHXc6C8lefD8KKfr5vY61brQlow==
 
 electron-to-chromium@^1.5.486:
-  version "1.5.497"
-  resolved "https://registry.yarnpkg.com/electron-to-chromium/-/electron-to-chromium-1.5.497.tgz#e8501f0c66100c66cfb4710b41c075497f042510"
-  integrity sha512-6AOdatCqk0KqRbYrO2+ZfyE6I4ukT07lGc0uXBPapvIg4vZ00hg+8kdO19nL7PVfS2pQBTb9yzdt1efkz02vvw==
+  version "1.5.500"
+  resolved "https://registry.yarnpkg.com/electron-to-chromium/-/electron-to-chromium-1.5.500.tgz#54aee302b5a1ab7b693a620bfe1611762cc437d1"
+  integrity sha512-vdI9K5/1kA1uX+TrzlCLM86I35h1xTJ6i0v6ubsujMUXuC2VqvDHmAY4kaJ2vNC1Lbvejq/5GI9xWMJrruCaZw==
 
 emoji-regex@^10.3.0:
   version "10.6.0"
@@ -4422,9 +4422,9 @@ engine.io@~6.6.0:
     ws "^8.23.0"
 
 enhanced-resolve@^5.26.0:
-  version "5.27.1"
-  resolved "https://registry.yarnpkg.com/enhanced-resolve/-/enhanced-resolve-5.27.1.tgz#892c5761e5096a5ea522f50b2252db9f035903ad"
-  integrity sha512-QnT3ioXm47iCbUZ4yz+I04XStINU9hslvd0XuifFqp9VjkEP3tOAhmhfbRCn4W5uFlpP76XqzFh4eQ8wRGRWMQ==
+  version "5.27.2"
+  resolved "https://registry.yarnpkg.com/enhanced-resolve/-/enhanced-resolve-5.27.2.tgz#c0fb18511efba2aad9b6459bd2edb6eb9d532b0c"
+  integrity sha512-Cpp3nuaI7ZdgEsvVP6zzk08uxrfGTSUnDwijv6PZfe8qHjcUYv5X9bJF71WTt5HwOeaeVandf9zACK4jcWroNw==
   dependencies:
     graceful-fs "^4.2.4"
     tapable "^2.3.3"
@@ -4439,7 +4439,7 @@ ent@~2.2.0:
     punycode "^1.4.1"
     safe-regex-test "^1.1.0"
 
-entities@^8.0.0, entities@^8.1.0:
+entities@^8.0.0:
   version "8.1.0"
   resolved "https://registry.yarnpkg.com/entities/-/entities-8.1.0.tgz#9632d69619ebdbe0cf0ef22f53088fe5a2163d86"
   integrity sha512-kxL7msIffSuh9aaFAMD7rxAIuTRMAHMeBtgHW2yUdWw732ZNh4MehkF2gdjvtdmikkaIP9bFDDJOPlsvm7avrA==
@@ -8617,9 +8617,9 @@ typescript@6.0.3, typescript@~6.0.3:
   integrity sha512-y2TvuxSZPDyQakkFRPZHKFm+KKVqIisdg9/CZwm9ftvKXLP8NRWj38/ODjNbr43SsoXqNuAisEf1GdCxqWcdBw==
 
 ua-parser-js@^0.7.30:
-  version "0.7.41"
-  resolved "https://registry.yarnpkg.com/ua-parser-js/-/ua-parser-js-0.7.41.tgz#9f6dee58c389e8afababa62a4a2dc22edb69a452"
-  integrity sha512-O3oYyCMPYgNNHuO7Jjk3uacJWZF8loBgwrfd/5LE/HyZ3lUIOdniQ7DNXJcIgZbwioZxk0fLfI4EVnetdiX5jg==
+  version "0.7.42"
+  resolved "https://registry.yarnpkg.com/ua-parser-js/-/ua-parser-js-0.7.42.tgz#aa06d8c132b2b31ccc4a6b093f9bf7ba3603ff57"
+  integrity sha512-ul+kFKZWeI3tW5+h4OQdzAOtNh8U8da1AHgoh4BC7u0vPm8dA5RRm1+Wk6Rz0jLXme7E5xgYkJNtOQWj5+szrg==
 
 unbox-primitive@^1.1.0:
   version "1.1.0"
