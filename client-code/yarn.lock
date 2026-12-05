@@ -1392,9 +1392,9 @@
     "@types/estree" "^1.0.9"
 
 "@es-joy/jsdoccomment@^1.1.0", "@es-joy/jsdoccomment@~1.2.4":
-  version "1.2.4"
-  resolved "https://registry.yarnpkg.com/@es-joy/jsdoccomment/-/jsdoccomment-1.2.4.tgz#60700547c730dd490fef0d6b62608adb1565e3ed"
-  integrity sha512-aCFLuIdLW25lsNz1XGxc3NdT0HNJLH67iSkTyBwR5sZv/4mHWKjIhsc2lzA4OrQHDMvAHqKWCdVXcb9HVnEpOQ==
+  version "1.2.5"
+  resolved "https://registry.yarnpkg.com/@es-joy/jsdoccomment/-/jsdoccomment-1.2.5.tgz#db2fde8e4ff1095229a0f0905415482136e262fc"
+  integrity sha512-95LF+2nV3bYtU5uoltiG7ASiV3t8ncPVuvOk6Yo+tAu9zDs4hNajGP3c6w5rxMGC/cS8v4+V0mqLUCaOe/vpEg==
   dependencies:
     "@types/estree" "^1.0.11"
     "@typescript-eslint/types" "^8.74.0"
@@ -3789,9 +3789,9 @@ camelcase@^5.0.0:
   integrity sha512-L28STB170nwWS63UjtlEOE3dldQApaJXZkOI1uMFfzf3rRuPegHaHesyee+YxQ+W6SvRDQV6UrdOdRiR153wJg==
 
 caniuse-lite@^1.0.30001810, caniuse-lite@^1.0.30001826:
-  version "1.0.30001829"
-  resolved "https://registry.yarnpkg.com/caniuse-lite/-/caniuse-lite-1.0.30001829.tgz#27657d53df825b26b71196e8fca5a00dbccd09aa"
-  integrity sha512-FeVvlaVr3r+cdHIYXyZhtVkqroSYjYaoNxItxQNjusurUE+IqODawDsbzk02HJgi2RdKiaGGFm+EKbXku+yITg==
+  version "1.0.30001830"
+  resolved "https://registry.yarnpkg.com/caniuse-lite/-/caniuse-lite-1.0.30001830.tgz#292c5c39cc0e1a58331612390b71814a2a1c8a45"
+  integrity sha512-0TFl6VuW52V0JxUPXnqjNNxZ9I8bAH9to34KYZZBUWe/5yD+YBWda/mBXxlwnLLHm5LSoGyyo2KeuNheSJXywA==
 
 caseless@~0.12.0:
   version "0.12.0"
@@ -4309,7 +4309,7 @@ dom-serialize@^2.2.1:
     extend "^3.0.0"
     void-elements "^2.0.0"
 
-dom-serializer@^3.0.0:
+dom-serializer@^3.0.0, dom-serializer@^3.2.0:
   version "3.2.0"
   resolved "https://registry.yarnpkg.com/dom-serializer/-/dom-serializer-3.2.0.tgz#6ec97b581031b7520a48f908785fe80e5edc2c23"
   integrity sha512-qSwy2wBIDAEcElArdIvo2TIarfWJuyKrtmNFPQ43l3ADeEdvXxTcmjFKb+Xw+1ryolATMQLCsecVnypTnFeHKg==
@@ -4331,11 +4331,11 @@ domhandler@^6.0.0, domhandler@^6.0.1:
     domelementtype "^3.0.0"
 
 domutils@^4.0.2:
-  version "4.1.1"
-  resolved "https://registry.yarnpkg.com/domutils/-/domutils-4.1.1.tgz#942207a93e6a5359791ee38776e9101d8216cdb1"
-  integrity sha512-+2wnY7KtKRbd/sHzKsrNHK7OZrmykkVrZMbXpBFEA+KDDxcAzVBAh9vEDkcQJFo6NRXONFM9OCqgd1vu8KHnYg==
+  version "4.1.2"
+  resolved "https://registry.yarnpkg.com/domutils/-/domutils-4.1.2.tgz#c94960cf772574b1013b6f73054be59046722fe2"
+  integrity sha512-oSgrKh9KaGyxAsJSThQksmgAExC1H+pns6jiR63KYshmOIO96L5mt77RwcjsVT9SyRH/AyjLOVqORK49HQ+XAg==
   dependencies:
-    dom-serializer "^3.0.0"
+    dom-serializer "^3.2.0"
     domelementtype "^3.0.0"
     domhandler "^6.0.0"
 
@@ -5031,9 +5031,9 @@ flat@^5.0.2:
   integrity sha512-b6suED+5/3rTpUBdG1gupIl8MPFCAMA0QXwmljLhvCUKcUvdE4gWky9zpuGCcXHOsz4J9wPGNWq6OKpmIzz3hQ==
 
 flatted@^3.2.7, flatted@^3.4.2:
-  version "3.5.1"
-  resolved "https://registry.yarnpkg.com/flatted/-/flatted-3.5.1.tgz#803415b62ddfb76661216ace690e0861f73996ca"
-  integrity sha512-qzp88St5qssOkS6hnWEvsFqE6SGoQtamMc6ghNo2s2idGn3rvHl/mdmLKQr5egZeVcqHfVCXtPoY+DP0flzPTg==
+  version "3.6.1"
+  resolved "https://registry.yarnpkg.com/flatted/-/flatted-3.6.1.tgz#ee935c1865840ea810fc388bae8d16240d847c7d"
+  integrity sha512-y+dSAAo8rcx1/R6Z3XbZkNN2bou7nx+EhemVqSpklBZdLCxJbtCG4WnuGXrDanpFht8umbN0+4BLlf8wtDoLhg==
 
 flru@1.0.2:
   version "1.0.2"
@@ -7458,9 +7458,9 @@ regenerate@^1.4.2, regenerate@^1.5.0:
   integrity sha512-1s+CxXjJ71i7LNVy8nYwg47XV4y6lAnOEhsMtSKq3WpmPfhl9LuKlTqKIn/3yUpE8lBz+W+TT88Bxyhnr0U4yw==
 
 regex-parser@^2.2.11:
-  version "2.3.1"
-  resolved "https://registry.yarnpkg.com/regex-parser/-/regex-parser-2.3.1.tgz#ee3f70e50bdd81a221d505242cb9a9c275a2ad91"
-  integrity sha512-yXLRqatcCuKtVHsWrNg0JL3l1zGfdXeEvDa0bdu4tCDQw0RpMDZsqbkyRTUnKMR0tXF627V2oEWjBEaEdqTwtQ==
+  version "2.3.2"
+  resolved "https://registry.yarnpkg.com/regex-parser/-/regex-parser-2.3.2.tgz#adf0978d97996706727524b148dcd286abd55b96"
+  integrity sha512-loplqcWLQIyUOLPeT25Ww2v2B9ljFSnMqm/C24INlr3deAYNposJYV2cixfYZrccPS6/FCl8F4+CJD5MCQNc3Q==
 
 regexp.prototype.flags@^1.5.4:
   version "1.5.4"
@@ -7890,9 +7890,9 @@ sax@>=0.6.0, sax@^1.2.4:
   integrity sha512-42tBVwLWnaQvW5zc4HbZrTuWccECCZfBi92FDuwtqxasH+JbPB3/FOKb1m222K42R4WxuxzzMsTswfzgtSu64Q==
 
 schema-utils@^4.0.0, schema-utils@^4.2.0, schema-utils@^4.3.3, schema-utils@^4.8.1, schema-utils@^4.8.5:
-  version "4.8.5"
-  resolved "https://registry.yarnpkg.com/schema-utils/-/schema-utils-4.8.5.tgz#aa5abf4653e45af6a4c7c0ab7ef11d6f18ffcf22"
-  integrity sha512-K1RRP7aTUAY2lGXNzPwjMK6AMMzbETdpF3pTPMEnH/RrpmPx6K1X47/gSebrV+1I9pRcgpwZwqpYBlyZAsliiw==
+  version "4.8.6"
+  resolved "https://registry.yarnpkg.com/schema-utils/-/schema-utils-4.8.6.tgz#798d7a1d0e2c6cdbf2fe748d5d2fb524d3488d56"
+  integrity sha512-p1AakpIb7UaoNejuUDx3I4Szh1rRrTurfbHpdyeUvOLWeZ+2D93xepCWWb1bhA9l/Ca0msnHIxtRAVXknESeHA==
   dependencies:
     "@types/json-schema" "^7.0.15"
     ajv "^8.20.0"
@@ -7950,9 +7950,9 @@ send@^1.1.0, send@^1.2.0:
     statuses "^2.0.2"
 
 serialize-javascript@^7.0.3:
-  version "7.1.4"
-  resolved "https://registry.yarnpkg.com/serialize-javascript/-/serialize-javascript-7.1.4.tgz#477af55bdec0d831fa3b209245f673217fd27380"
-  integrity sha512-FqlEuoTq/zRmA4Lg6aOqyH3lCHbUtCB0bmHCeFniX2GBdDqMJM3FwdvEhlE5Pim1dlt2FfBdVPmUNNiGhhKqpw==
+  version "7.1.5"
+  resolved "https://registry.yarnpkg.com/serialize-javascript/-/serialize-javascript-7.1.5.tgz#705b6c784c53c6012390b0698f9f874baafd65d3"
+  integrity sha512-8YxzXvpSvNitephSjF3hUd6xaNJJx8IPXFldxorGn38OqGkRzzSjtzoa2R5BD54jZrZ7kIb3df+oeOzWXEQ+bw==
 
 serve-index@^1.9.2:
   version "1.9.2"
@@ -8383,9 +8383,9 @@ sync-message-port@^1.0.0:
   integrity sha512-gAQ9qrUN/UCypHtGFbbe7Rc/f9bzO88IwrG8TDo/aMKAApKyD6E3W4Cm0EfhfBb6Z6SKt59tTCTfD+n1xmAvMg==
 
 tapable@^2.2.1, tapable@^2.3.0, tapable@^2.3.3:
-  version "2.3.4"
-  resolved "https://registry.yarnpkg.com/tapable/-/tapable-2.3.4.tgz#c05c277006ccba52e04e1bbddff2e189ee48fca8"
-  integrity sha512-NHFiWnAbMJxNNpBwiO7jJVGDuqMxT9/oV8v57RR+fgBQShkJil5inGD8/xWy0hjLyHQyX1tu27QANhlz3KBqCg==
+  version "2.3.5"
+  resolved "https://registry.yarnpkg.com/tapable/-/tapable-2.3.5.tgz#23602add704e545458c27866759180fffc880644"
+  integrity sha512-d3v8XoKcB6f2Ez2phHYI8ywkzkSoApnmrgnEkd9JWSZAaWpUI9xWYJFpe1Qorw+iUCnPGAXSZzCQXxmsMib8IA==
 
 terser@5.51.2:
   version "5.51.2"
