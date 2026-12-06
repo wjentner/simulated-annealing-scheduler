@@ -1392,15 +1392,15 @@
     "@types/estree" "^1.0.9"
 
 "@es-joy/jsdoccomment@^1.1.0", "@es-joy/jsdoccomment@~1.2.4":
-  version "1.2.5"
-  resolved "https://registry.yarnpkg.com/@es-joy/jsdoccomment/-/jsdoccomment-1.2.5.tgz#db2fde8e4ff1095229a0f0905415482136e262fc"
-  integrity sha512-95LF+2nV3bYtU5uoltiG7ASiV3t8ncPVuvOk6Yo+tAu9zDs4hNajGP3c6w5rxMGC/cS8v4+V0mqLUCaOe/vpEg==
+  version "1.2.6"
+  resolved "https://registry.yarnpkg.com/@es-joy/jsdoccomment/-/jsdoccomment-1.2.6.tgz#52c8036ed808f4002c578bc1280abc4e4f026e22"
+  integrity sha512-lvIJ6m9GS0xxLBtCBuVkzrktAbgCEqTupSPkomOaSeRG2zbqFkOV5ABO9QJGmwXlzeKf/Qk6nqJ09AKxbeSiJQ==
   dependencies:
     "@types/estree" "^1.0.11"
     "@typescript-eslint/types" "^8.74.0"
     comment-parser "1.4.11"
     esquery "^1.7.0"
-    jsdoc-type-pratt-parser "~9.5.0"
+    jsdoc-type-pratt-parser "~9.5.1"
 
 "@es-joy/resolve.exports@1.2.0":
   version "1.2.0"
@@ -6010,10 +6010,10 @@ jsbn@~0.1.0:
   resolved "https://registry.yarnpkg.com/jsbn/-/jsbn-0.1.1.tgz#a5e654c2e5a2deb5f201d96cefbca80c0ef2f513"
   integrity sha512-UVU9dibq2JcFWxQPA6KCqj5O42VOmAY3zQUfEKxU0KpTGXwNoCjkX1e13eHNvw/xPynt6pU0rZ1htjWTNTSXsg==
 
-jsdoc-type-pratt-parser@~9.5.0:
-  version "9.5.0"
-  resolved "https://registry.yarnpkg.com/jsdoc-type-pratt-parser/-/jsdoc-type-pratt-parser-9.5.0.tgz#fa77c742b35ec2468cc4b22cc41aca77dcdaecec"
-  integrity sha512-Qu/AuBJocEUhxq187P4Ud7xGBHB+NhtrclSrS7Utkr6uNeeh8BrZ5+Ax/AGe8VXQLGY+4oYgbUp04hY8iGsIWA==
+jsdoc-type-pratt-parser@~9.5.1:
+  version "9.5.1"
+  resolved "https://registry.yarnpkg.com/jsdoc-type-pratt-parser/-/jsdoc-type-pratt-parser-9.5.1.tgz#cba013499d3c6513b8cbf05086fb9fb1246a8f57"
+  integrity sha512-kdYJpnvQhLMYvnVVvRjn8SC/o/7bBF3sh6L+ByjLcmc+14XTAZSjJYrIUP8QFcbbhQmwPWzIWTOEHcUoXaiO3A==
   dependencies:
     "@types/estree" "^1.0.9"
 
