@@ -234,9 +234,9 @@
     lmdb "3.5.9"
 
 "@angular/cdk@^22.2.2":
-  version "22.3.2"
-  resolved "https://registry.yarnpkg.com/@angular/cdk/-/cdk-22.3.2.tgz#e83c38595e4d3ae53dde723dd282937be5bc2f76"
-  integrity sha512-lX0S2HLATGJh2zaIZm2eqCgD3/O16QnEs2Jz4AITLAgqTit5xjenqGAuLR+Me48QbPXf3FoDlvh2Hi8DBC37Zw==
+  version "22.3.3"
+  resolved "https://registry.yarnpkg.com/@angular/cdk/-/cdk-22.3.3.tgz#0daacff69a0e894fc42edc73b33a69d146df0a93"
+  integrity sha512-7wJ0hccQYXigO5Nn1nPoARM4hoArWpK7jkJj0lxhIwel9SIxRkoKDu5kP6u7O2kw8EKe5R4TFVvRFQ75H+hh6A==
   dependencies:
     parse5 "^8.0.0"
     tslib "^2.3.0"
@@ -311,16 +311,16 @@
   integrity sha512-O+aNP3WB3PoVx1mNOw1lOlgIvJO/yq1XF9iM7/xNM6Od69TII8LuJEFDm2FFtVI28vg6Y00BOF0/Apiaw+DYaQ==
 
 "@angular/material-luxon-adapter@^22.2.2":
-  version "22.3.2"
-  resolved "https://registry.yarnpkg.com/@angular/material-luxon-adapter/-/material-luxon-adapter-22.3.2.tgz#ea1373a11dfe2a921e7e19dde6a4cff2afdea412"
-  integrity sha512-F2PL39DV+ViDt7BxGbxJhjPOT216sEBHY1gf860QtLU+0sTEU/vLERbX7LcKmjuDAp7M0bwwWyNgs7Bd+z6gVQ==
+  version "22.3.3"
+  resolved "https://registry.yarnpkg.com/@angular/material-luxon-adapter/-/material-luxon-adapter-22.3.3.tgz#bd8901b986e32248a428808e9b02d980f54903ea"
+  integrity sha512-YKJK1DS4+7JDtHzC7dr9Sv0f4vkZAIYjqYq3algb1zB36We8qluUNLGot9hzSvKis03Mr18dVwVJIAU9OlYpHA==
   dependencies:
     tslib "^2.3.0"
 
 "@angular/material@^22.2.2":
-  version "22.3.2"
-  resolved "https://registry.yarnpkg.com/@angular/material/-/material-22.3.2.tgz#89acd88d9a50b73210d2413b99f0b60b7d4b7870"
-  integrity sha512-1P1Ofy6Zt8y233w3MnOlvEZoZh3wf8TvgM20tH0QjcYeugferT87CaqOfcQN2RT8GFdaUlpvHzEzSMN6iBgILg==
+  version "22.3.3"
+  resolved "https://registry.yarnpkg.com/@angular/material/-/material-22.3.3.tgz#adae732b4bea413cc5ffe4c5cde0bc5975baa1ac"
+  integrity sha512-wdNnpMPqFynC0RROYLEZQCnrplUbqCfHWFb8JkrKKqsH+U34nb0bFBX2ZCa3Ii+WKHldUzCziXhrEipyg+4WRA==
   dependencies:
     tslib "^2.3.0"
 
@@ -2871,9 +2871,9 @@
   integrity sha512-YBdNe5JcjYR0sPhJW1QIeRCmI11YhYvaRuGCs9+WCeTTb+Yhb2BE2XMe5/wAqF10FK5g3+q1PDhQABfT7aX0gg==
 
 "@types/express-serve-static-core@*", "@types/express-serve-static-core@^5.0.0", "@types/express-serve-static-core@^5.1.1":
-  version "5.1.3"
-  resolved "https://registry.yarnpkg.com/@types/express-serve-static-core/-/express-serve-static-core-5.1.3.tgz#9d34c88c0c9ee62b9a6e4d9f8ab8d7e29688e6b4"
-  integrity sha512-dPfW8NFiOF4wOHc7+N/QSxlY9cfSsenewGbAz8C8U/MULPd/YZ27LvJUIlzaXie7e6Ove9YunJGgC9tbHD2cKw==
+  version "5.1.4"
+  resolved "https://registry.yarnpkg.com/@types/express-serve-static-core/-/express-serve-static-core-5.1.4.tgz#390b02bf11470b9e7318c7911a0259ea08d0d88e"
+  integrity sha512-T/lMumr9/Yx2lI/3BC+YlMB3MZe8wo61wqsANks61vsrvscX+knG8CFp1XLWEHOqGVyPEBCsMqu81u/sO2iJZA==
   dependencies:
     "@types/node" "*"
     "@types/qs" "*"
@@ -2937,16 +2937,16 @@
   integrity sha512-6KSjliQAXK8ZLgFQO4B7iE4Rpf/B3rItzCFuXezBY/XIAGxOdLd7vRNK9/StRPwiS/yJsVbB7HKpW46B8tcEuQ==
 
 "@types/node@*", "@types/node@>=10.0.0":
-  version "26.6.11"
-  resolved "https://registry.yarnpkg.com/@types/node/-/node-26.6.11.tgz#17799a1ddc1edfc99222a906a0952b3c9be8794a"
-  integrity sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ==
+  version "26.6.12"
+  resolved "https://registry.yarnpkg.com/@types/node/-/node-26.6.12.tgz#955dca42dec0bea2a6898e0fdc52f40171ccabac"
+  integrity sha512-h66s0eBOU3ft10iH445vz5xkINr7pxStqYUwrKDsTPlSFX8cpr95NvPL7//EXRZSWHAS5lhQMp+sRWO5a3teXg==
   dependencies:
     undici-types "~8.9.0"
 
 "@types/node@^24.13.3":
-  version "24.19.4"
-  resolved "https://registry.yarnpkg.com/@types/node/-/node-24.19.4.tgz#0e3f4b1d395738577d4d0e08f9403b00eae8f3d4"
-  integrity sha512-s04odlR3ksJrLu7QLi+pddkWLD0RmSbcP9KuWn2/ozQKAp/YgwBC/6x9kJj8yAzZnGPfxePm7zm7nysVPCRagw==
+  version "24.19.5"
+  resolved "https://registry.yarnpkg.com/@types/node/-/node-24.19.5.tgz#9d59aaf848a35c38390f90ea1530fdca328af174"
+  integrity sha512-ec/rFZqAUZi/EC7ULlCz+5PA1LhVyJRuKosNWxIwxqmTBl2s3HrNfHePxJboPKzzjPl4POoSp1b0bSyrjz2sRQ==
   dependencies:
     undici-types ">=7.24.0 <7.24.7"
 
@@ -3839,7 +3839,7 @@ chardet@^2.1.1:
   resolved "https://registry.yarnpkg.com/chardet/-/chardet-2.2.0.tgz#005d664f2cbd4961888d2e2c32c5a69e59d8eec4"
   integrity sha512-rddelWYNPRrXq6PtNEN2S3f6t9ILzvqaN5pVgi4kqt9jHQaXIial9PznB5iSPVlQSLNaaH22ItWz3EJtQ10+OA==
 
-chokidar@6.0.0, chokidar@^6.0.0:
+chokidar@6.0.0:
   version "6.0.0"
   resolved "https://registry.yarnpkg.com/chokidar/-/chokidar-6.0.0.tgz#66bb84678ab40b8d25679d71f3955bd206ab618b"
   integrity sha512-Ec2Z7wpcKBiMpR7DxteoqS/sq5G5d2A4fpxzPv6+fD7xNNdrTghn7L11YwV5EN1B3i72Erc3XVT5FkWIDx90+A==
@@ -3867,6 +3867,13 @@ chokidar@^5.0.0:
   integrity sha512-TQMmc3w+5AxjpL8iIiwebF73dRDF4fBIieAqGn9RGCWaEVwQ6Fb2cGe31Yns0RRIzii5goJ1Y7xbMwo1TxMplw==
   dependencies:
     readdirp "^5.0.0"
+
+chokidar@^6.0.0:
+  version "6.0.1"
+  resolved "https://registry.yarnpkg.com/chokidar/-/chokidar-6.0.1.tgz#6ba86d10250517d183103550fb5a6d8ac12769c6"
+  integrity sha512-DdCUGv60+pqzfkIoaZhg1n+tbyRB7BpSoBgcTX0d+rIVjrOqOC0VjBjkqMN207DzuCyzSpKOS4rqNCTS7VMCpA==
+  dependencies:
+    readdirp "^5.1.1"
 
 chrome-trace-event@^1.0.2:
   version "1.0.4"
@@ -6742,9 +6749,9 @@ node-gyp-build-optional-packages@5.2.2:
     detect-libc "^2.0.1"
 
 node-releases@^2.0.64:
-  version "2.0.68"
-  resolved "https://registry.yarnpkg.com/node-releases/-/node-releases-2.0.68.tgz#ca1c9b1ed312c877108696da250ae3c74441c711"
-  integrity sha512-lZJDB8ekFEoJtlzAyNZnUXcMYT+bXeLvC4IwVJf4J1rCUfDlMPphEVPzj9b7ysEJqIglwP5qS92CXFqDCg5VxA==
+  version "2.0.69"
+  resolved "https://registry.yarnpkg.com/node-releases/-/node-releases-2.0.69.tgz#f20925a596924ad77b783792f53b02314e65b81a"
+  integrity sha512-d5F42lBs2joQkGNrIMVwWvM9wfSqvU/a3Lg+1GJMbNhflgOE6riYjwjkfCyNzNpvblWPeLIUn5Z78Rx6mAGXBg==
 
 normalize-path@^3.0.0, normalize-path@~3.0.0:
   version "3.0.0"
@@ -8852,9 +8859,9 @@ webpack-dev-middleware@8.6.0:
     ws "^8.18.3"
 
 webpack-dev-middleware@^8.4.0:
-  version "8.7.4"
-  resolved "https://registry.yarnpkg.com/webpack-dev-middleware/-/webpack-dev-middleware-8.7.4.tgz#2000f66212a8a957a516ce5141201159ab5f87d9"
-  integrity sha512-oQqbU/oUkUM9HWG0062z2vb/DoHFq0U6WzOy0QzFmbx3Qc1hR3m/M8GT+T/ucu39+CuVRbEqYuGVNAQZU6Gm0A==
+  version "8.8.0"
+  resolved "https://registry.yarnpkg.com/webpack-dev-middleware/-/webpack-dev-middleware-8.8.0.tgz#6faadb1ce236fb7d32df1589694999c84d44cbab"
+  integrity sha512-XKRDpdl7s3ACIfsgSBTA43lcJrVgDGQdrfDtbJ2INz9lcm5AU3jiwoskIDedk0kDoSpzv+X35uvKxVNfpxIQMA==
   dependencies:
     memfs "^4.68.2"
     mime-db "^1.54.0"
