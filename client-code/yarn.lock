@@ -6028,10 +6028,10 @@ jasmine-core@~2.8.0:
   resolved "https://registry.yarnpkg.com/jasmine-core/-/jasmine-core-2.8.0.tgz#bcc979ae1f9fd05701e45e52e65d3a5d63f1a24e"
   integrity sha512-SNkOkS+/jMZvLhuSx1fjhcNWUC/KG6oVyFUGkSBEr9n1axSNduWU8GlI7suaHXr4yxjet6KjrUZxUTE5WzzWwQ==
 
-jasmine-core@~7.0.0:
-  version "7.0.2"
-  resolved "https://registry.yarnpkg.com/jasmine-core/-/jasmine-core-7.0.2.tgz#afee5b1edd630c714b3b064193756d28f201a317"
-  integrity sha512-YMVijt84KPQQFm1db1AQAxTXfq0k3wU06OkepLViljURFqiRQ7EYYX2eUAshhUv9fA9t1E2N65GrdqvupA9VPQ==
+jasmine-core@~7.1.0:
+  version "7.1.0"
+  resolved "https://registry.yarnpkg.com/jasmine-core/-/jasmine-core-7.1.0.tgz#7b8e1add932fa3fa5bf3cf98aaed370856d98e9c"
+  integrity sha512-1/3PQ6jz1bFE+rBBiOtx51lvmgC8ZZyc/53aQ78yFwr7EehR2y8nhEAA/LfDKGVlHDHT/uf+jwsE05m3Uheezg==
 
 jasmine-spec-reporter@~7.0.0:
   version "7.0.0"
