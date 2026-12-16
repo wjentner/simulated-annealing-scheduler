@@ -4790,10 +4790,10 @@ eslint-plugin-import@2.32.0:
     string.prototype.trimend "^1.0.9"
     tsconfig-paths "^3.15.0"
 
-eslint-plugin-jsdoc@65.8.1:
-  version "65.8.1"
-  resolved "https://registry.yarnpkg.com/eslint-plugin-jsdoc/-/eslint-plugin-jsdoc-65.8.1.tgz#f20439ae2ca588a652c72a01b59b3cc35d28a8c7"
-  integrity sha512-tXyoYD1STolRtPWJ7haPBvEjgBdvk6doqM0hkC7XbIKsQYKc7WL2bxjNP7FfxkdKEC0Y9czpuYMzq663g4qq2A==
+eslint-plugin-jsdoc@65.8.2:
+  version "65.8.2"
+  resolved "https://registry.yarnpkg.com/eslint-plugin-jsdoc/-/eslint-plugin-jsdoc-65.8.2.tgz#731ab2ad52fb4ccf9074bf41211cdb7fae7a8247"
+  integrity sha512-KX+CWp/LLuH3GhSWUYJP3FY5BrQnBdbpTBVJZDegEqEHFE6FfhI7janxTqAyv1Ba+kueNWJIrvKJIUR8vOiidw==
   dependencies:
     "@es-joy/escodegen" "^5.0.1"
     "@es-joy/jsdoccomment" "~1.2.9"
