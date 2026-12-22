@@ -5421,9 +5421,9 @@ hookified@^1.15.0:
   integrity sha512-MvG/clsADq1GPM2KGo2nyfaWVyn9naPiXrqIe4jYjXNZQt238kWyOGrsyc/DmRAQ+Re6yeo6yX/yoNCG5KAEVg==
 
 hookified@^3.0.4, hookified@^3.1.0, hookified@^3.3.0:
-  version "3.3.0"
-  resolved "https://registry.yarnpkg.com/hookified/-/hookified-3.3.0.tgz#b6e23328ea16656a0ee929757809f11cbcd54375"
-  integrity sha512-7itCHBx6OrPuJRWo+0DpqQUg5D065a+njwbfZnjg6+Hkhvrsgbo5B9ZLRVn6EaAIzy94pqPp9YuOPPtfQsBg0Q==
+  version "3.3.1"
+  resolved "https://registry.yarnpkg.com/hookified/-/hookified-3.3.1.tgz#cf80b19b593f0fed2ac58abe3da001fcff55160c"
+  integrity sha512-ORUEDMQ9CkwDKKg4hAwMiCQ4famgD9kSsVzpfsDlyviBRWJ1As3M9yaJvpIH702Ru7MJGFnOLeabeHKxwqE/5A==
 
 hosted-git-info@^10.1.0:
   version "10.1.1"
