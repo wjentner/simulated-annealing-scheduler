@@ -214,9 +214,9 @@
     lmdb "3.5.9"
 
 "@angular/cdk@^22.2.2":
-  version "22.3.5"
-  resolved "https://registry.yarnpkg.com/@angular/cdk/-/cdk-22.3.5.tgz#cbaff45bc2869850dd8f6f89aea376764fd97381"
-  integrity sha512-XPLu1B5G0SQ4tuu+c0gi7IkrOeoGdtUQKEBL4+h0ZiMd8+agYTxLWl1792xAL50TARlh/KvmvwO9YlIBn1abhQ==
+  version "22.3.6"
+  resolved "https://registry.yarnpkg.com/@angular/cdk/-/cdk-22.3.6.tgz#4ee0bf66c7a0f991d8fb76d774387dad39f81c87"
+  integrity sha512-Im3ysXe7k12rplENTdhdrI8HrAKrgShhmbRoK6Sl1zZsfuoFnbHdPHdtu9gt7mxfny57L9wOjLclzkQjt7J0+A==
   dependencies:
     parse5 "^8.0.0"
     tslib "^2.3.0"
@@ -291,16 +291,16 @@
   integrity sha512-kES8gORh5fa1UL+sKzH4T7+BNHMj2+3cv/TqwR6zcbDfku+M+/qwvoPHGptUxRdcmBq6fB7HFZw7CtFnVeFt6A==
 
 "@angular/material-luxon-adapter@^22.2.2":
-  version "22.3.5"
-  resolved "https://registry.yarnpkg.com/@angular/material-luxon-adapter/-/material-luxon-adapter-22.3.5.tgz#0433df72494e8961c29c66e36841f963f8591ac0"
-  integrity sha512-QCAIhwhoVRROs8vDZRgf5UNa7eGh9jQfVlzfyhS38JiN2LIRGh25R+B5/e+VaaybF6HD6z5ls70hjyRvt3OxDQ==
+  version "22.3.6"
+  resolved "https://registry.yarnpkg.com/@angular/material-luxon-adapter/-/material-luxon-adapter-22.3.6.tgz#cd20db9e42ba1596985ffabc00f815778a5ca52c"
+  integrity sha512-8HWBxCcIWv3K+DHus6E/20AUrYjq+QFsyNHW9i7rIolEC3+ua1LcH9L4q+fBFCnZVueDbuiChsoGUMy80rTg4w==
   dependencies:
     tslib "^2.3.0"
 
 "@angular/material@^22.2.2":
-  version "22.3.5"
-  resolved "https://registry.yarnpkg.com/@angular/material/-/material-22.3.5.tgz#81f29e35828e25b0622cf32014fe5a41aa0f41d5"
-  integrity sha512-pzqdnARZIoYeUBPEtk7YH+hLpf14NW01qTW37mnGF6MHHUleGU4BElqHSIuSEDOUcdJOqI5Q8Zooi4W2Bh8Hvw==
+  version "22.3.6"
+  resolved "https://registry.yarnpkg.com/@angular/material/-/material-22.3.6.tgz#6dbcc7d9d87dadf196358001b800c96de9db3939"
+  integrity sha512-hR9bdiDCtavkvLnfdP7eS9Jl1ACYZ9R+JasWd0UkeWJrbSt6YX7liIhBSykHkpe0+SwFQEoYi2Lq86lGXFWsYA==
   dependencies:
     tslib "^2.3.0"
 
@@ -4459,9 +4459,9 @@ ee-first@1.1.1:
   integrity sha512-WMwm9LhRUo+WUaRN+vRuETqG89IgZphVSNkdFgeb6sS/E4OrDIN7t48CAewSHXc6C8lefD8KKfr5vY61brQlow==
 
 electron-to-chromium@^1.5.513:
-  version "1.5.516"
-  resolved "https://registry.yarnpkg.com/electron-to-chromium/-/electron-to-chromium-1.5.516.tgz#276642173fa6471ce26359c0ba4c95d0d3cf1fea"
-  integrity sha512-qcVQGedSRCTGwKH73iaJeqt8zolKv69/exvw/V3bQrXvsMdlHtN39bQyXd9VbiqnItnpdrpB4Bod6+YSJHIRXg==
+  version "1.5.517"
+  resolved "https://registry.yarnpkg.com/electron-to-chromium/-/electron-to-chromium-1.5.517.tgz#07baf337dccb7122cd03bd8a2b880550b5b6038c"
+  integrity sha512-xLabu7/GolFWpERFLb/RNIVTAsOEmMfWHcCwFnv0I5yqs9O5FMpMxrmSiceqan+qmqLP9JxM9BLVB0TCzVGAqw==
 
 emoji-regex@^10.3.0:
   version "10.6.0"
